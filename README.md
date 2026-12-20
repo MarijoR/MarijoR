@@ -1,21 +1,12 @@
 # Marijo Radman
 
-I think about physical AI, mostly about who builds the machines.
+**When AI gets a body, who builds it?**
 
-Before this I co-founded Alterscope, which builds risk infrastructure for DeFi, and led it until 2026. Before that I spent ten years developing actuators and electric drives. Also researching synthetic data generation for robotics applications.
+I spent ten years developing actuators and electric drives. Now I write about physical AI from the machine side.
 
-## Past Work
+Take a robot that packs groceries. Can the same gripper lift a carton of milk and pick up a ripe peach? Who makes the fingertips, and how long do they last? If a person reaches into the workspace, who checks that the robot stops in time?
 
-- Co-founded Alterscope, risk infrastructure for decentralised finance
-- Built crypto analytics venture focused on incentive design for DAOs and enterprises
-- Won hackathons at Avalanche (2022), Miami Wormhole (2022), and ETH Amsterdam
-- Built infrastructure projects exploring DeFi primitives and protocol design
-- Ten years developing actuators and electric drives in industry and automotive
-
-## Writing and Talks
-
-- **Liquidity Series** - Deep dives into market structure and systemic pressure points
-- **Web3 Founders Podcast** - Conversations with builders
+Those are the questions I follow from design to production and safety sign-off. I’m also exploring where synthetic data helps in robotics and which tests still need a real machine.
 
 ## Connect
 
