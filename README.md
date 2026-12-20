@@ -1,32 +1,25 @@
 # Marijo Radman
 
-I work on **liquidity, market structure, and risk** in crypto markets.
+I think about physical AI, mostly about who builds the machines.
 
-My focus is not price or narratives, but how pressure accumulates inside systems through margin, funding, collateral constraints, and settlement design—and how that pressure resolves when choice disappears.
+Before this I co-founded Alterscope, which builds risk infrastructure for DeFi, and led it until 2026. Before that I spent ten years developing actuators and electric drives. Also researching synthetic data generation for robotics applications.
 
-I currently build research and infrastructure at **[@alterscope](https://github.com/alterscope)**. Alongside this, I publish and speak about recurring liquidity failure modes across market cycles. Also researching synthetic data generation for robotics applications.
+## Past Work
 
-This profile is used to share first-principles thinking on market structure; not commentary or market calls.
+- Co-founded Alterscope, risk infrastructure for decentralised finance
+- Built crypto analytics venture focused on incentive design for DAOs and enterprises
+- Won hackathons at Avalanche (2022), Miami Wormhole (2022), and ETH Amsterdam
+- Built infrastructure projects exploring DeFi primitives and protocol design
+- Ten years developing actuators and electric drives in industry and automotive
 
-## Content
+## Writing and Talks
 
 - **Liquidity Series** - Deep dives into market structure and systemic pressure points
 - **Web3 Founders Podcast** - Conversations with builders
 
-## Past Work
-
-- Built crypto analytics venture focused on incentive design for DAOs and enterprises
-- Won hackathons at Avalanche (2022), Miami Wormhole (2022), and ETH Amsterdam
-- Built infrastructure projects exploring DeFi primitives and protocol design
-
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/marijo-radman/)
-- [X](https://x.com/marijo_radman)
+- [X](https://x.com/GoatWithoutBoat)
 - [Substack](https://substack.com/@marijor)
 - [YouTube](https://youtube.com/@MarijoRadman) / [The Radmans](https://youtube.com/@theradmans)
-
----
-
-*First-principles thinking on market structure, liquidity, and systemic risk in decentralized finance.*
-
